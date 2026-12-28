@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+.git/
+data/
+chroma_db/
+company_data.db
+eval_dataset.json
+eval_results_*.csv
