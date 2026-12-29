@@ -38,6 +38,8 @@ flowchart TD
 
 > **UI Preview:** Add a screenshot of the Streamlit app with **View Agent Trace & Retrieved Context** expanded (e.g., upload to `docs/screenshot.png` and embed with `![Streamlit UI](docs/screenshot.png)`).
 
+<img width="1912" height="960" alt="image" src="https://github.com/user-attachments/assets/90c53c02-2f75-4f73-98d3-c399a9d32dab" />
+
 ---
 
 ## Key Features
