@@ -1,5 +1,5 @@
-Metric,Vector-Only (Baseline),Hybrid (Vector+BM25),Change
-faithfulness,0.825,0.988,+19.7%
-answer_relevancy,0.75,0.791,+5.5%
-context_precision,0.281,0.25,-11.1%
-context_recall,0.417,0.458,+10.0%
+Metric,Base,Hybrid,Rerank,Total Δ
+faithfulness,0.771,0.988,0.904,+17.3%
+answer_relevancy,0.726,0.791,0.753,+3.7%
+context_precision,0.156,0.25,0.281,+80.1%
+context_recall,0.417,0.458,0.521,+24.9%
